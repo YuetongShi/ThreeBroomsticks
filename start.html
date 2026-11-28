@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papa's Three Broomsticks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background: url('Graphics/hogsmade.png') center center / cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Patrick Hand', cursive, sans-serif;
+        }
+
+        .logo {
+            max-width: 560px;
+            width: 72%;
+            margin-bottom: 24px;
+            filter: drop-shadow(0 10px 16px rgba(24, 12, 4, 0.65));
+            animation: floatLogo 3.2s ease-in-out infinite;
+        }
+
+        /* Outer dark-wood & parchment double pill border */
+        .play-btn {
+            position: relative;
+            cursor: pointer;
+            padding: 6px;
+            border-radius: 999px;
+            background: #FFFDF7;
+            border: 5px solid #2A1608;
+            box-shadow: 0 8px 0 #1B0D04, 0 14px 24px rgba(0, 0, 0, 0.55);
+            transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease;
+            outline: none;
+            font-family: 'Patrick Hand', cursive, sans-serif;
+            font-size: large;
+        }
+
+        /* Inner butterbeer amber capsule */
+        .play-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 48px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, #F8BE4B 0%, #D9821E 54%, #B55D0E 100%);
+            border: 3px solid #6E3608;
+            box-shadow: inset 0 4px 6px rgba(255, 250, 224, 0.75), inset 0 -4px 8px rgba(84, 35, 4, 0.55);
+        }
+
+        .play-text {
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 1;
+            color: #FFFDF5;
+            letter-spacing: 3px;
+            text-shadow:
+                    -2px -2px 0 #381A06,
+                    2px -2px 0 #381A06,
+                    -2px  2px 0 #381A06,
+                    2px  2px 0 #381A06,
+                    0px  4px 0 #261003;
+        }
+
+        .tri {
+            width: 0;
+            height: 0;
+            border-top: 13px solid transparent;
+            border-bottom: 13px solid transparent;
+            filter: drop-shadow(0 2px 0 #381A06);
+        }
+
+        .tri-right {
+            border-left: 20px solid #FFF3C4;
+        }
+
+        .tri-left {
+            border-right: 20px solid #FFF3C4;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.06) translateY(-2px);
+        }
+
+        .play-btn:hover .play-inner {
+            background: linear-gradient(180deg, #FFCE63 0%, #E69028 54%, #C26813 100%);
+        }
+
+        .play-btn:active {
+            transform: scale(0.98) translateY(5px);
+            box-shadow: 0 3px 0 #1B0D04, 0 6px 12px rgba(0, 0, 0, 0.5);
+        }
+
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-7px); }
+        }
+    </style>
+</head>
+<body>
+
+<img src="Graphics/logo.png" alt="Papa's Three Broomsticks" class="logo">
+
+<button class="play-btn" id="playBtn">
+    <div class="play-inner">
+        <span class="tri tri-right"></span>
+        <span class="play-text">PLAY!</span>
+        <span class="tri tri-left"></span>
+    </div>
+</button>
+
+<script>
+    document.getElementById('playBtn').addEventListener('click', () => {
+        window.location.href = 'storage.html';
+    });
+</script>
+
+</body>
+</html>
