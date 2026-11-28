@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papa's Three Broomsticks - Save Slots</title>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background:
+                    linear-gradient(rgba(10, 9, 8, 0.96), rgba(6, 5, 5, 0.98)),
+                    url('Graphics/hogsmade.png') center center / cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Patrick Hand', cursive, sans-serif;
+        }
+
+        .slots-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            width: 90%;
+            max-width: 1120px;
+        }
+
+        .parchment-slot {
+            position: relative;
+            flex: 1;
+            max-width: 340px;
+            aspect-ratio: 3 / 4;
+            background: url('Graphics/parchment.png') center center / contain no-repeat;
+            display: flex;
+            justify-content: center;
+            cursor: pointer;
+            filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.9));
+            transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+            animation: dropIn 0.68s cubic-bezier(0.22, 1.25, 0.36, 1) backwards;
+        }
+
+        .parchment-slot:nth-child(1) { animation-delay: 0.10s; }
+        .parchment-slot:nth-child(2) { animation-delay: 0.10s; }
+        .parchment-slot:nth-child(3) { animation-delay: 0.10s; }
+
+        .parchment-slot:hover {
+            transform: translateY(-8px) scale(1.03);
+        }
+
+        .slot-title {
+            position: absolute;
+            top: 16%;
+            width: 74%;
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            color: #4A250B;
+            letter-spacing: 1.5px;
+            text-shadow: 0 1px 0 rgba(255, 245, 220, 0.6);
+        }
+
+        @keyframes dropIn {
+            0% {
+                opacity: 0;
+                transform: translateY(-110vh) rotate(-4deg);
+            }
+            70% {
+                opacity: 1;
+                transform: translateY(18px) rotate(1.5deg);
+            }
+            85% {
+                transform: translateY(-8px) rotate(-0.8deg);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) rotate(0deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="slots-container">
+    <div class="parchment-slot">
+        <div class="slot-title">Coming Soon</div>
+    </div>
+
+    <div class="parchment-slot">
+        <div class="slot-title">Coming Soon</div>
+    </div>
+
+    <div class="parchment-slot">
+        <div class="slot-title">Coming Soon</div>
+    </div>
+</div>
+
+</body>
+</html>
