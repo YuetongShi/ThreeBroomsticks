@@ -36,7 +36,7 @@
     "order": {
       "drink": "mulled mead",
       "topping": "honey drizzle",
-      "cake": "rock cake"
+      "cake": "honey"
     }
   },
   {
@@ -65,8 +65,18 @@
     "sprite": "Graphics/mcgonagall.png",
     "order": {
       "drink": "gilly water",
-      "topping": "earl grey",
+      "topping": "earl grey zest",
       "cake": "scone"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Cedric",
+    "sprite": "Graphics/cedric.png",
+    "order": {
+      "drink": "pumpkin juice",
+      "topping": "lemon zest",
+      "cake": "caramel"
     }
   },
   {
@@ -84,9 +94,109 @@
     "name": "Krum",
     "sprite": "Graphics/krum.png",
     "order": {
-      "drink": "butter beer",
+      "drink": "mulled mead",
       "topping": "cream",
       "cake": "chocolate"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Fred",
+    "sprite": "Graphics/fred.png",
+    "order": {
+      "drink": "butter beer",
+      "topping": "honey drizzle",
+      "cake": "chocolate"
+    }
+  },
+  {
+    "id": 12,
+    "name": "George",
+    "sprite": "Graphics/george.png",
+    "order": {
+      "drink": "butter beer",
+      "topping": "chocolate drizzle",
+      "cake": "honey"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Cho",
+    "sprite": "Graphics/cho.png",
+    "order": {
+      "drink": "herbal tea",
+      "topping": "lemon zest",
+      "cake": "scone"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Luna",
+    "sprite": "Graphics/luna.png",
+    "order": {
+      "drink": "pumpkin juice",
+      "topping": "mystery drizzle",
+      "cake": "strawberry"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Neville",
+    "sprite": "Graphics/neville.png",
+    "order": {
+      "drink": "butter beer",
+      "topping": "chocolate crunch",
+      "cake": "lemon"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Katie",
+    "sprite": "Graphics/katie.png",
+    "order": {
+      "drink": "pumpkin juice",
+      "topping": "lollipop drizzle",
+      "cake": "strawberry"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Tonks",
+    "sprite": "Graphics/tonks.png",
+    "order": {
+      "drink": "gilly water",
+      "topping": "lollipop drizzle",
+      "cake": "strawberry"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Angelina",
+    "sprite": "Graphics/angelina.png",
+    "order": {
+      "drink": "butter beer",
+      "topping": "cinnamon",
+      "cake": "sugarplum"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Fleur",
+    "sprite": "Graphics/fleur.png",
+    "order": {
+      "drink": "gilly water",
+      "topping": "earl grey zest",
+      "cake": "lemon"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Ernie",
+    "sprite": "Graphics/snape.png",
+    "order": {
+      "drink": "gilly water",
+      "topping": "mystery drizzle",
+      "cake": "honey"
     }
   }
 ]
