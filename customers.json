@@ -16,7 +16,7 @@
     "order": {
       "drink": "pumpkin juice",
       "topping": "cinnamon",
-      "cake": "treacle tart"
+      "cake": "scone"
     }
   },
   {
@@ -67,6 +67,26 @@
       "drink": "gilly water",
       "topping": "earl grey",
       "cake": "scone"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Snape",
+    "sprite": "Graphics/snape.png",
+    "order": {
+      "drink": "pumpkin juice",
+      "topping": "cinnamon",
+      "cake": "sugarplum"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Krum",
+    "sprite": "Graphics/krum.png",
+    "order": {
+      "drink": "butter beer",
+      "topping": "cream",
+      "cake": "chocolate"
     }
   }
 ]
