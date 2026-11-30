@@ -1,0 +1,26 @@
+/* game.css - Shared fixed-aspect-ratio stage for all gameplay screens */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #0b0908; /* Dark letterbox bars for ultrawide/tall screens */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Lock 16:9 aspect ratio across all screen sizes */
+.game-stage {
+    position: relative;
+    width: min(100vw, 177.78vh);  /* 16 / 9 = 1.7778 */
+    height: min(100vh, 56.25vw);  /* 9 / 16 = 0.5625 */
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.9);
+}

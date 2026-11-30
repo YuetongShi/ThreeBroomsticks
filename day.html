@@ -1,0 +1,30 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papa's Three Broomsticks - Day Transition</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background: #0b0908 url('Graphics/day.png') center center / cover no-repeat;
+        }
+    </style>
+</head>
+<body>
+
+<script>
+    // 自动获取从 storage.html 传过来的 mode ('rosmerta' 或 'taylor')
+    const params = new URLSearchParams(window.location.search);
+    const currentMode = params.get('mode') || localStorage.getItem('selectedWorker') || 'rosmerta';
+    console.log('Current Game Mode:', currentMode);
+</script>
+
+</body>
