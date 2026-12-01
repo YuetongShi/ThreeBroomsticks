@@ -21,6 +21,7 @@ class Order {
             drink: 100,
             topping: 100,
             cake: 100,
+            total: 100,
         };
 
         // Fetch customers.json directly and assign matched order items
@@ -82,12 +83,16 @@ class Order {
         let timePenalty = 0
         // From arrive to take Order: 2 mins grace period, then 1 penalty per 5s, penalty rounded up
         if(takeWaitSeconds > 120)
-            timePenalty += Math.ceil((takeWaitSeconds - 120) / 5)
+            timePenalty += Math.ceil((takeWaitSeconds - 120) / 5);
 
         // From take order to serve: 5 mins grace period, then 1 penalty per 10s, penalty rounded up
         if(serveWaitSeconds > 300)
-            timePenalty += Math.ceil((takeWaitSeconds - 120) / 10)
+            timePenalty += Math.ceil((takeWaitSeconds - 120) / 10);
 
         this.scores.wait = Math.max(0, 100 - timePenalty);
+
+        // Calculate the average: total score, score round down
+        const sum = this.scores.wait + this.scores.drink + this.scores.topping + this.scores.cake;
+        this.scores.total = Math.floor(sum / 4);
     }
 }

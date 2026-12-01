@@ -10,7 +10,7 @@ After digging through the Harry Potter books and classic Papa's games, I finally
 
 ---
 ## 🧩 Design Challenges & Resolutions
-- **Menu & Ingredient Balancing**: Designing the 9 character orders in `customers.json` was surprisingly tricky because three constraints had to be satisfied simultaneously:
+- **Menu & Ingredient Balancing ( Core Non-Technical Challenge)**: Designing the 9 character orders in `customers.json` was surprisingly tricky because three constraints had to be satisfied simultaneously:
   1. **No duplicates**: Every customer's `(drink, soft topping, hard topping, cake)` combo must be unique.
   2. **Character fit**: Orders need to match each character's personality and lore (e.g., Ron with chocolate cake, McGonagall with Earl Grey zest).
   3. **Asset coverage**: Every single ingredient in the pool (including the newly added `strawberry` cake) should appear at least twice across all customer orders so no artwork goes to waste.<br><br/>
@@ -22,7 +22,11 @@ After digging through the Harry Potter books and classic Papa's games, I finally
     2. Added `alert.js` to detect mobile portrait mode (`innerHeight > innerWidth`) and prompt users to rotate to landscape.<br><br/>
 - **Time & State Ownership (`Day` vs. `Order`)**:
   - **Initial Bottleneck**: Originally planned to let the `Day` class track when each customer leaves and split the two waiting phases (waiting to order vs. waiting for food). However, passing timestamps back and forth between `Day`, `takeOrder()`, and `Order` created messy cross-class coupling.<br><br/>
-  - **Resolution**: Separated responsibilities cleanly — `Day` acts strictly as a scheduler/spawner that releases customers over time, while each `Customer` (and their `Order`) owns and records its own timestamps (`arriveTime`, `takeTime`, `serveTime`) to calculate the waiting score independently.
+  - **Resolution**: Separated responsibilities cleanly — `Day` acts strictly as a scheduler/spawner that releases customers over time, while each `Customer` (and their `Order`) owns and records its own timestamps (`arriveTime`, `takeTime`, `serveTime`) to calculate the waiting score independently.<br><br/>
+- **Architecture & OOP Class Boundaries (Core Technical Challenge)**:
+  - **Bottleneck**: Figuring out which classes are actually needed, defining single responsibilities for each class, and mapping out composition relationships. Initially planned to create a dedicated `Customer` class, only to realize it contained pure static attributes with zero methods/behavior.<br><br/>
+  - **Resolution**: Dropped the redundant `Customer` class and converted it into a static data file (`customers.json`) composed directly into the `Order` class (`this.customer`). The most effective way to untangle this confusion was stepping away from the IDE and mapping every requirement on paper — tracing how each piece of data mutates and which class owns it (time-consuming upfront, but saves massive refactoring later).
+
 
 ---
 ## 🚀 MVP Scope & Scoring Strategy
